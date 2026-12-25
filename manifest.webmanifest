@@ -1,0 +1,20 @@
+{
+  "name": "Gislene Estaciona no Natal",
+  "short_name": "Gislene Estaciona",
+  "description": "Jogo de Natal da Gislene: manobre o carro e estacione na vaga verde.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#101e42",
+  "theme_color": "#101e42",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
